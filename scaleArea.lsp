@@ -1,5 +1,5 @@
 ;Scale by ref. area
-;2024, ARKANCE.world - www.cadforum.cz
+;2026, www.cads.cz
 
 (defun C:SCALEAREA ( / ss e area1 area2 q pt)
  (prompt "\nSelect objects to scale:")
