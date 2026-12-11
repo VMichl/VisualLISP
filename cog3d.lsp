@@ -1,5 +1,5 @@
 ;COG3D - display center of gravity point for solids and regions
-;CAD Studio a.s. - www.cadstudio.cz  www.cadforum.cz
+;www.cads.cz
 ;
 (defun c:COG3D ( / ent coords objent objent-vl)
   (vl-load-com)
@@ -21,5 +21,5 @@
   (setvar "cmdecho" 1)
   (prin1)
 )
-(princ "CADstudio COG3D command loaded")
+(princ "CADs COG3D command loaded")
 (prin1)
