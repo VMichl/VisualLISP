@@ -2,8 +2,8 @@
 ; CLISP Maze 20030311 by Joe Wingbermuehle - maze generator
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 ;
-; Mod from CLISP to VisualLISP by CAD Studio, 2018 - www.cadstudio.cz  www.cadforum.cz
-; - like us on Facebook - fb.com/CADstudio
+; Mod from CLISP to VisualLISP by CADs, 2026 - www.cads.cz
+; - like us on Facebook - fb.com/CADsCZ
 ;
 ; The width and height of the maze. Both must be odd!
 (setq *width* 39) ; 139
