@@ -1,5 +1,5 @@
 ;Get common center of selected objects (COG, bounding box, XYZ)
-;CAD Studio - www.cadstudio.cz  www.cadforum.cz
+;www.cads.cz
 ;
 (defun C:CenOf ( / inline ss ssl pt LL UR bbox xmin ymin zmin xmax ymax zmax)
   (setq inline (not (zerop (getvar "CMDACTIVE"))))
