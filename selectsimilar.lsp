@@ -1,5 +1,5 @@
 ;;; Select Similar - universal (combines SSX, _SELECTSIMILAR, SELSIM and other tools)
-;;; (C)2024, ARKANCE CZ - www.cadforum.cz, supports also LT and Web AutoCADs
+;;; (C)2026, www.cads.cz, supports also LT and Web AutoCADs
 ;;;-----------------------------------------------------------------------------------
 
 ;SELECTSIMILARMODE
@@ -340,4 +340,4 @@ lst
  (SELECTSIMILAR 0)
 )
 
-(princ "\nSelectSimilar (SelS) command loaded, by ARKANCE, CADforum.cz.")(princ)
+(princ "\nSelectSimilar (SelS) command loaded, by CADs.cz.")(princ)
