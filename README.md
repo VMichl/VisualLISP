@@ -2,7 +2,7 @@
 Various freeware LISP tools for AutoCAD:
 
 **MAZE.LSP** - random maze generator for AutoCAD, converted from CLISP
-![Maze](https://www.cadforum.cz/img/maze.png)
+![Maze](https://cads.cz/img/maze.png)
 
 **TotalLayouts.LSP** - automatic reactor creating a field variable with the current number of DWG-layouts *(autoload this)*
 
@@ -21,6 +21,6 @@ Various freeware LISP tools for AutoCAD:
 **ScaleArea.LSP** - scale object (polygon) relatively to achieve target area
 
 
-Hundreds of other freeware tools available on https://www.cadforum.cz
-(and follow ARKANCE CZ / CAD Studio on LinkedIn and on Facebook - @ArkanceCZ)
+Hundreds of other freeware tools available on https://cads.cz
+(and follow Vladimir Michl on LinkedIn and on Facebook - @CADsCZ)
 
