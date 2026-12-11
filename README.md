@@ -20,7 +20,9 @@ Various freeware LISP tools for AutoCAD:
 
 **ScaleArea.LSP** - scale object (polygon) relatively to achieve target area
 
+**Img2Ole.LSP** - convert external attached images to internal OLE objects in DWG
+
 
 Hundreds of other freeware tools available on https://cads.cz
-(and follow Vladimir Michl on LinkedIn and on Facebook - @CADsCZ)
+(and follow Vladimir Michl on LinkedIn - [VMichl](https://www.linkedin.com/in/vmichl/) and on Facebook - [@CADs.cz](https://fb.com/CADs.cz))
 
