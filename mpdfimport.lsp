@@ -1,5 +1,5 @@
-;Multipage PDF import - www.cadforum.cz (www.ARKANCE.world)
-;V1.2, 2024
+;Multipage PDF import - www.cads.cz
+;V1.2, 2026
 
 (defun C:MPDFimport (/ fn pg pg1 pgN pgN0 pt initpt cell cmde imp cols row)
  (setq fn (getfiled "Select PDF file to import" "" "pdf" 8))
