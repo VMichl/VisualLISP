@@ -1,4 +1,4 @@
-;Convert texts to block references of the same name (www.cadforum.cz)
+;Convert texts to block references of the same name (www.cads.cz)
 ; text "Lampa" -> insert block 'LAMPA'
 
 (defun C:Txt2Ref ( / ss ssl n ent edata txt pt lay rot cmde)
